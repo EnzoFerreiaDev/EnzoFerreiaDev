@@ -1,10 +1,10 @@
-# 👋 Olá, eu sou Enzo Ferreira!
+# Olá, eu me chamo Enzo Ferreira!
 
-💻 **Desenvolvedor Backend em formação**, apaixonado por tecnologia e programação.
+**Desenvolvedor Backend em formação**, apaixonado por tecnologia e programação.
 
 Atualmente estou desenvolvendo minhas habilidades em **Python, lógica de programação e desenvolvimento de sistemas backend**, criando projetos para colocar em prática tudo o que venho aprendendo.
 
-## 🚀 Sobre mim
+## Sobre mim:
 
 * 🐍 Estudando **Python**
 * 🧠 Praticando **lógica de programação**
@@ -13,7 +13,7 @@ Atualmente estou desenvolvendo minhas habilidades em **Python, lógica de progra
 * 🔨 Criando projetos próprios para desenvolver minhas habilidades
 * 🎯 Buscando evoluir constantemente como desenvolvedor
 
-## 🛠️ Tecnologias e ferramentas
+## Tecnologias e ferramentas 🛠
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
@@ -21,17 +21,17 @@ Atualmente estou desenvolvendo minhas habilidades em **Python, lógica de progra
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" alt="GitHub"/>
 </p>
 
-## 📌 Projetos
+## Projetos 📌
 
-### 🏦 Sistemas em Portugol
+### Sistemas em Portugol 🏦
 
 Projetos desenvolvidos para praticar lógica de programação, estruturas de dados, funções, registros e sistemas completos.
 
-### 🐍 Sistemas em Python
+### Sistemas em Python 🐍
 
 Projetos desenvolvidos a partir dos conhecimentos adquiridos em Portugol, utilizando Python para evoluir minhas habilidades de programação e desenvolvimento backend.
 
-## 📚 Atualmente estudando
+## Atualmente estudando 📚
 
 ```text
 Lógica de programação
@@ -45,11 +45,11 @@ Desenvolvimento Backend
 Projetos cada vez mais completos
 ```
 
-## 🎯 Objetivo
+## Objetivo 💪🏻
 
 Meu objetivo é me especializar em **desenvolvimento Backend**, continuar estudando Python e construir projetos cada vez mais completos, adquirindo experiência para iniciar minha carreira profissional na área de tecnologia.
 
-## 📫 Contato
+## Contato 📫
 
 💼 GitHub: [@EnzoFerreiaDev](https://github.com/EnzoFerreiaDev)
 
