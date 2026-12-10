@@ -1,13 +1,13 @@
 # Olá, eu me chamo Enzo Ferreira!
 
-**Desenvolvedor Backend em formação**, apaixonado por tecnologia e programação.
+** Sou Desenvolvedor Backend em formação**, apaixonado por tecnologia e programação.
 
-Atualmente estou desenvolvendo minhas habilidades em **Python, lógica de programação e desenvolvimento de sistemas backend**, criando projetos para colocar em prática tudo o que venho aprendendo.
+Atualmente procuro evoluir meu conhecimento e habilidades em **Python, FastAPI, Docker para melhorar meu desenvolvimento de sistemas backend**, e venho criando projetos para colocar em prática tudo o que venho aprendendo.
 
 ## Sobre mim:
 
-- 🐍 Estudando **Python**
-- 🧠 Praticando **lógica de programação**
+- 🐍 Conhecimento Intermediário em **Python**
+- 🧠 Raciocínio Intermediário em **lógica de programação**
 - 📚 Experiência de estudos com **Portugol/Visualg**
 - ⚙️ Focado em **desenvolvimento Backend**
 - 🔨 Criando projetos próprios para desenvolver minhas habilidades
