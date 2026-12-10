@@ -6,20 +6,21 @@ Atualmente estou desenvolvendo minhas habilidades em **Python, lógica de progra
 
 ## Sobre mim:
 
-* 🐍 Estudando **Python**
-* 🧠 Praticando **lógica de programação**
-* 📚 Experiência de estudos com **Portugol/Visualg**
-* ⚙️ Focado em **desenvolvimento Backend**
-* 🔨 Criando projetos próprios para desenvolver minhas habilidades
-* 🎯 Buscando evoluir constantemente como desenvolvedor
+- 🐍 Estudando **Python**
+- 🧠 Praticando **lógica de programação**
+- 📚 Experiência de estudos com **Portugol/Visualg**
+- ⚙️ Focado em **desenvolvimento Backend**
+- 🔨 Criando projetos próprios para desenvolver minhas habilidades
+- 🎯 Buscando evoluir constantemente como desenvolvedor
 
 ## Tecnologias e ferramentas 🛠
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" alt="GitHub"/>
-</p>
+[![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
+[![Git](https://skillicons.dev/icons?i=git)](https://git-scm.com/)
+[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/)
+[![MySQL](https://skillicons.dev/icons?i=mysql)](https://www.mysql.com/)
+[![FastAPI](https://skillicons.dev/icons?i=fastapi)](https://fastapi.tiangolo.com/)
+[![Docker](https://skillicons.dev/icons?i=docker)](https://www.docker.com/)
 
 ## Projetos 📌
 
@@ -39,6 +40,12 @@ Lógica de programação
 Portugol
        ↓
 Python
+       ↓
+SQL e Banco de Dados
+       ↓
+FastAPI
+       ↓
+Docker
        ↓
 Desenvolvimento Backend
        ↓
