@@ -30,5 +30,14 @@ Atualmente estou desenvolvendo minhas habilidades em **Python, lógica de progra
 ### Banco de dados
 
 [![MySQL](https://skillicons.dev/icons?i=mysql)](https://www.mysql.com/)
-[![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
-[![PostgreSQL](https://skillicons.dev/icons?i=postgres)](https://www.post
+[![SQLite](https://skillicons.dev/icons?i=sqlite)](https://www.sqlite.org/)
+[![PostgreSQL](https://skillicons.dev/icons?i=postgres)](https://www.postgresql.org/)
+
+### Ferramentas e desenvolvimento
+
+[![Git](https://skillicons.dev/icons?i=git)](https://git-scm.com/)
+[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/)
+[![Docker](https://skillicons.dev/icons?i=docker)](https://www.docker.com/)
+[![VS Code](https://skillicons.dev/icons?i=vscode)](https://code.visualstudio.com/)
+
+**Outras ferramentas:** Poetry • Pytest • Ruff • Alembic
