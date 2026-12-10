@@ -16,7 +16,7 @@ Atualmente estou desenvolvendo minhas habilidades em **Python, lógica de progra
 ## Tecnologias e ferramentas 🛠
 
 [![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
-[![JSON](https://skillicons.dev/icons?i=json)](https://www.json.org/)
+[![JSON](https://img.shields.io/badge/JSON-Data%20Format-000000?style=for-the-badge)](https://www.json.org/)
 [![MySQL](https://skillicons.dev/icons?i=mysql)](https://www.mysql.com/)
 [![FastAPI](https://skillicons.dev/icons?i=fastapi)](https://fastapi.tiangolo.com/)
 [![Docker](https://skillicons.dev/icons?i=docker)](https://www.docker.com/)
