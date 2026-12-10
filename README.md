@@ -15,51 +15,20 @@ Atualmente estou desenvolvendo minhas habilidades em **Python, lógica de progra
 
 ## Tecnologias e ferramentas 🛠
 
+### Linguagens e formatos
+
 [![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
-[![MySQL](https://skillicons.dev/icons?i=mysql)](https://www.mysql.com/)
+[![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)](https://www.json.org/)
+[![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)](https://en.wikipedia.org/wiki/SQL)
+
+### Backend
+
 [![FastAPI](https://skillicons.dev/icons?i=fastapi)](https://fastapi.tiangolo.com/)
-[![Docker](https://skillicons.dev/icons?i=docker)](https://www.docker.com/)
-[![Git](https://skillicons.dev/icons?i=git)](https://git-scm.com/)
-[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/)
+[![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge)](https://docs.pydantic.dev/)
+[![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge)](https://www.sqlalchemy.org/)
 
-## Projetos 📌
+### Banco de dados
 
-### Sistemas em Portugol 🏦
-
-Projetos desenvolvidos para praticar lógica de programação, estruturas de dados, funções, registros e sistemas completos.
-
-### Sistemas em Python 🐍
-
-Projetos desenvolvidos a partir dos conhecimentos adquiridos em Portugol, utilizando Python para evoluir minhas habilidades de programação e desenvolvimento backend.
-
-## Atualmente estudando 📚
-
-```text
-Lógica de programação
-       ↓
-Portugol
-       ↓
-Python
-       ↓
-SQL e Banco de Dados
-       ↓
-FastAPI
-       ↓
-Docker
-       ↓
-Desenvolvimento Backend
-       ↓
-Projetos cada vez mais completos
-```
-
-## Objetivo 💪🏻
-
-Meu objetivo é me especializar em **desenvolvimento Backend**, continuar estudando Python e construir projetos cada vez mais completos, adquirindo experiência para iniciar minha carreira profissional na área de tecnologia.
-
-## Contato 📫
-
-💼 GitHub: [@EnzoFerreiaDev](https://github.com/EnzoFerreiaDev)
-
----
-
-⭐ Se algum dos meus projetos for interessante
+[![MySQL](https://skillicons.dev/icons?i=mysql)](https://www.mysql.com/)
+[![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
+[![PostgreSQL](https://skillicons.dev/icons?i=postgres)](https://www.post
